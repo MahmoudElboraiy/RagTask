@@ -1,0 +1,6 @@
+**/bin/
+**/obj/
+**/.vs/
+**/wwwroot/lib/
+*.user
+appsettings.json
